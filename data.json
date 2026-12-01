@@ -1,0 +1,145 @@
+{
+  "store": {
+    "name": { "fr": "Sino Maroc Shop", "ar": "سينو مغرب شوب" },
+    "origin_country": "CN",
+    "destination_country": "MA",
+    "currency": "MAD",
+    "languages": ["fr", "ar"],
+    "is_test_data": true
+  },
+  "categories": [
+    { "id": "cat-tea", "name": { "fr": "Thés et infusions", "ar": "الشاي والأعشاب" } },
+    { "id": "cat-electronics", "name": { "fr": "Électronique", "ar": "إلكترونيات" } },
+    { "id": "cat-home", "name": { "fr": "Maison et cuisine", "ar": "المنزل والمطبخ" } }
+  ],
+  "products": [
+    {
+      "id": "P001",
+      "sku": "TEA-LJ-250",
+      "name": { "fr": "Thé vert Longjing 250 g", "ar": "شاي أخضر لونغجينغ 250 غرام" },
+      "category_id": "cat-tea",
+      "price_mad": 79,
+      "compare_at_price_mad": 99,
+      "stock": 120,
+      "rating": 4.6,
+      "short_description": {
+        "fr": "Thé vert chinois aux feuilles plates et au goût floral délicat.",
+        "ar": "شاي أخضر صيني بأوراق مسطحة ونكهة زهرية خفيفة."
+      },
+      "image_url": "https://placehold.co/800x800/png?text=Longjing+Tea",
+      "image_alt": "Thé vert Longjing"
+    },
+    {
+      "id": "P002",
+      "sku": "TEA-PE-357",
+      "name": { "fr": "Thé Pu-erh 357 g", "ar": "شاي بو-إر 357 غرام" },
+      "category_id": "cat-tea",
+      "price_mad": 189,
+      "compare_at_price_mad": null,
+      "stock": 45,
+      "rating": 4.8,
+      "short_description": {
+        "fr": "Thé noir fermenté du Yunnan, saveur terreuse et corsée, idéal après les repas.",
+        "ar": "شاي أسود مختمر من إقليم يونان، بنكهة ترابية قوية ومريحة بعد الوجبات."
+      },
+      "image_url": "https://placehold.co/800x800/png?text=Pu-erh+Tea",
+      "image_alt": "Thé Pu-erh"
+    },
+    {
+      "id": "P003",
+      "sku": "HOME-TP-900",
+      "name": { "fr": "Théière en fonte 900 ml", "ar": "إبريق شاي من الحديد الزهر 900 مل" },
+      "category_id": "cat-home",
+      "price_mad": 249,
+      "compare_at_price_mad": 299,
+      "stock": 30,
+      "rating": 4.5,
+      "short_description": {
+        "fr": "Théière en fonte émaillée avec filtre inox, conserve la chaleur de l'infusion.",
+        "ar": "إبريق من الحديد المطلي مع مصفاة ستانلس، يحافظ على حرارة الشاي."
+      },
+      "image_url": "https://placehold.co/800x800/png?text=Cast+Iron+Teapot",
+      "image_alt": "Théière en fonte"
+    },
+    {
+      "id": "P004",
+      "sku": "ELEC-EB-53",
+      "name": { "fr": "Écouteurs Bluetooth 5.3", "ar": "سماعات بلوتوث 5.3" },
+      "category_id": "cat-electronics",
+      "price_mad": 149,
+      "compare_at_price_mad": 199,
+      "stock": 200,
+      "rating": 4.3,
+      "short_description": {
+        "fr": "Écouteurs sans fil avec réduction de bruit, autonomie 6 h et boîtier de charge.",
+        "ar": "سماعات لاسلكية مع تقليل الضوضاء، تدوم 6 ساعات ومعها علبة شحن."
+      },
+      "image_url": "https://placehold.co/800x800/png?text=Bluetooth+Earbuds",
+      "image_alt": "Écouteurs Bluetooth"
+    },
+    {
+      "id": "P005",
+      "sku": "ELEC-PB-20K",
+      "name": { "fr": "Batterie externe 20 000 mAh", "ar": "بطارية خارجية 20000 مللي أمبير" },
+      "category_id": "cat-electronics",
+      "price_mad": 189,
+      "compare_at_price_mad": null,
+      "stock": 80,
+      "rating": 4.4,
+      "short_description": {
+        "fr": "Power bank 20 000 mAh avec charge rapide 22,5 W et deux ports USB.",
+        "ar": "بطارية خارجية بسعة 20000 مللي أمبير، شحن سريع 22.5 واط ومنفذان USB."
+      },
+      "image_url": "https://placehold.co/800x800/png?text=Power+Bank",
+      "image_alt": "Power bank 20000 mAh"
+    },
+    {
+      "id": "P006",
+      "sku": "ELEC-CH-65W",
+      "name": { "fr": "Chargeur USB-C 65 W", "ar": "شاحن USB-C بقوة 65 واط" },
+      "category_id": "cat-electronics",
+      "price_mad": 129,
+      "compare_at_price_mad": 159,
+      "stock": 0,
+      "rating": 4.7,
+      "short_description": {
+        "fr": "Chargeur GaN compact 65 W pour smartphones, tablettes et ordinateurs portables.",
+        "ar": "شاحن GaN صغير بقوة 65 واط للهواتف والأجهزة اللوحية والحواسيب المحمولة."
+      },
+      "image_url": "https://placehold.co/800x800/png?text=USB-C+Charger",
+      "image_alt": "Chargeur USB-C 65 W"
+    },
+    {
+      "id": "P007",
+      "sku": "ELEC-SW-PRO",
+      "name": { "fr": "Montre connectée sport", "ar": "ساعة ذكية رياضية" },
+      "category_id": "cat-electronics",
+      "price_mad": 249,
+      "compare_at_price_mad": 349,
+      "stock": 60,
+      "rating": 4.2,
+      "short_description": {
+        "fr": "Montre connectée avec suivi du sommeil, cardiofréquencemètre et étanchéité IP68.",
+        "ar": "ساعة ذكية مع تتبع النوم ومقياس نبض القلب ومقاومة للماء IP68."
+      },
+      "image_url": "https://placehold.co/800x800/png?text=Smart+Watch",
+      "image_alt": "Montre connectée sport"
+    },
+    {
+      "id": "P008",
+      "sku": "HOME-KN-6PC",
+      "name": { "fr": "Set de couteaux 6 pièces", "ar": "طقم سكاكين 6 قطع" },
+      "category_id": "cat-home",
+      "price_mad": 215,
+      "compare_at_price_mad": null,
+      "stock": 25,
+      "rating": 4.4,
+      "short_description": {
+        "fr": "Set de 6 couteaux en acier inoxydable avec support en bois.",
+        "ar": "طقم من 6 سكاكين من الستانلس ستيل مع حامل خشبي."
+      },
+      "image_url": "https://placehold.co/800x800/png?text=Knife+Set",
+      "image_alt": "Set de couteaux"
+    }
+  ]
+}
